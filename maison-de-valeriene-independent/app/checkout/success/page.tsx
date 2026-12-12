@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function CheckoutSuccessPage() { return <section className="page-shell content-page"><div className="empty-state"><p className="eyebrow">PAYMENT RECEIVED</p><h1>Thank you.</h1><p>Your payment has been verified. Keep your order reference for any enquiry with the Maison.</p><Link className="button button-primary" href="/collections">RETURN TO THE COLLECTION</Link></div></section>; }

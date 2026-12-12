@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "The Maison" };
+export default function AboutPage() { return <section className="page-shell content-page narrow-page"><p className="eyebrow">THE MAISON</p><h1>Antiquity,<br/>reimagined.</h1><p className="long-copy">Maison De Valeriene explores the meeting point of classical art and contemporary streetwear. Drawing from Greek and Roman sculpture, architecture and visual history, each edition translates enduring forms into a modern wardrobe.</p><p className="long-copy">The first edition, Fate & Glory, looks to two enduring ideas: the conviction to act and the pursuit of victory.</p></section>; }
